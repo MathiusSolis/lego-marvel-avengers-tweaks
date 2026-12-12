@@ -1,0 +1,6 @@
+LegoMarvelAvengersTweaks.asi
+LegoMarvelAvengersTweaks.log
+LegoMarvelAvengersTweaks-cache/
+build/
+dist/
+*.exe
