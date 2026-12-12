@@ -13,7 +13,8 @@
 64 bits con DirectX 11, `LEGOMARVELAvengers_DX11.exe`). Por ahora quita los **tirones al pasar de un sector a otro en
 los mundos abiertos (hubs)**.
 
-Es el comienzo del mod: más adelante se sumarán otras mejoras.
+Es el comienzo del mod: más adelante se sumarán otras mejoras, como corregir los pocos detalles que fallan en
+pantallas panorámicas.
 
 ## Qué corrige
 
@@ -41,6 +42,15 @@ prácticamente no ocurre), pero se puede reducir casi del todo:
   ```
   __GL_SHADER_DISK_CACHE_SKIP_CLEANUP=1 %command%
   ```
+
+## Pantallas panorámicas
+
+El juego ya se ve bien en pantallas panorámicas, salvo uno o dos detalles mínimos que se descuadran, y alguna cosa
+más en formatos ultrapanorámicos. Por ahora el mod no toca nada de esto; está previsto corregirlo más adelante.
+
+## Próximamente
+
+- Corregir los detalles que fallan en pantallas panorámicas y ultrapanorámicas.
 
 ## Versiones de las tiendas
 

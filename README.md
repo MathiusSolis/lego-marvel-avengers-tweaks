@@ -13,7 +13,8 @@
 executable, `LEGOMARVELAvengers_DX11.exe`). For now it removes the **hitches when moving from one sector of the
 open-world hubs to another**.
 
-This is where the mod starts: more improvements will follow.
+This is where the mod starts: more improvements will follow, such as fixing the few details that break on wide
+screens.
 
 ## What it fixes
 
@@ -41,6 +42,15 @@ but it can be almost completely avoided:
   ```
   __GL_SHADER_DISK_CACHE_SKIP_CLEANUP=1 %command%
   ```
+
+## Wide screens
+
+The game already looks fine on wide screens, except for one or two tiny details that are out of place, and a few more
+on ultrawide formats. For now the mod does not touch any of this; fixing it is planned.
+
+## Coming later
+
+- Fix the details that break on wide and ultrawide screens.
 
 ## Store versions
 
